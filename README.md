@@ -10,5 +10,7 @@ Work for max 32 bait message with correct padding.
 
 python script use on RPi side, now wasnt include in repository
 
+for referenc on test, I use python library
+
 
 Include custom interface for communicate with Raspberry Pi
